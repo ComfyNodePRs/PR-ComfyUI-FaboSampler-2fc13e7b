@@ -44,13 +44,13 @@ A model patcher (`MODEL` → `MODEL`) that separates predicted latents into low,
 ## Installation
 
 ### Via ComfyUI Manager / Comfy Registry
-Search for **ComfyUI Fabo Sampler** (`frikkievosloo`) in ComfyUI Manager and click **Install**.
+Search for **ComfyUI Fabo Sampler** in ComfyUI Manager and click **Install**.
 
 ### Manual Installation
 1. Navigate to your `ComfyUI/custom_nodes/` directory.
 2. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Syphervos/ComfyUI-FaboSampler.git
    ```
 3. Restart ComfyUI. Both nodes appear under **`sampling/custom`**.
 
