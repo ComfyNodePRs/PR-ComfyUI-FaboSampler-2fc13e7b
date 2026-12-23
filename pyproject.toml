@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-fabo-sampler"
+description = "Iterative reverse-Fibonacci multi-scheduler cascade sampler and step-targeted multi-band frequency detail refiner for ComfyUI."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = ["torch"]
+
+[project.urls]
+Repository = "https://github.com"
+"Bug Tracker" = "https://github.com"
+Donation = "https://ko-fi.com"
+
+[tool.comfy]
+PublisherId = "frikkievosloo"
+DisplayName = "ComfyUI Fabo Sampler"
+Icon = ""
